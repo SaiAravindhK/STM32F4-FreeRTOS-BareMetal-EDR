@@ -1,0 +1,12 @@
+# Build directory and artifacts
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.list
+*.map
+*.su
+*.cyclo
+*.bin
+*.hex
